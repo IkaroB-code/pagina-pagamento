@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1><span class="hg">HG</span> STORE</h1>
+
+    <nav class="navbar-conteiner">
+        <a href="coleções">Coleções</a>
+        <a href="explorar">Explorar</a>
+        <a href="outlet">Outlet</a>
+    </nav>
+
+    <div class="right">
+        <div class="search-box">
+            <input type="text" placeholder="">
+        </div>
+    </div>
+    </header>
+
+    <section>
+        <div class="square">
+            <h1>&larr; Pagamento</h1>
+            <div class="square-conteiner">
+                <div class="square1"></div>
+                <div class="square1"></div>
+                <div class="square1"></div>
+            </div>
+            <div class="card">
+                <label for="card-number">Número do cartão</label>
+                <input type="text" id="card-number" maxlength="19" placeholder="0000 0000 0000 0000">
+            </div>
+            
+            <div class="validity">
+                <div class="box">
+                    <label>Data de validade</label>
+                    <input type="text" id="expiration-date" maxlength="5" placeholder="MM/AA">
+                </div>
+
+                <div class="box">
+                    <label>CVV</label>
+                    <input type="text" id="cvv" maxlength="4" placeholder="123">
+                </div>
+            </div>
+
+            <div class="name">
+                <label>Nome do titular</label>
+                <input type="text" id="card-name" placeholder="Nome como está no cartão">
+            </div>
+
+            <button>Concluir compra</button>
+
+        </div>
+
+        <div class="square2">
+
+            <hr>
+          
+            <div class="tennis">
+                <img src="./src/assets/image/tenis.svg" alt="tenis nike" class="product">
+                <h3>Nike Dunk Low -<br>White/University Blue <br><br> <span>R$ 845,99</span></h3>
+            </div>
+
+            <div class="glasses">
+                <img src="./src/assets/image/oculos.svg" alt="oculos de sol" class="product">
+                <h3>Óculos de Sol Masculino <br> Sun Style <br><br> <span>R$ 125,99</span></h3>
+            </div>
+
+            <div class="subtotal">
+                <span>Subtotal</span>
+                <span class="price">R$ 971,98</span>
+            </div>
+
+            <div class="freight">
+                <span>Frete</span>
+                <span class="free">GRÁTIS</span>
+            </div>
+
+            <hr class="linha2">
+
+            <div class="total">
+                <span>Total</span>
+                <span>R$ 971,98</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <h1><span class="hg">HG</span> STORE</h1>
+        <p>Definindo o futuro da cultura urbana <br> através do artesanato de alta qualidade <br> e do luxo moderno.</p>
+        <nav class="icons-media">
+            <a href=""><img src="./src/assets/image/instagram.svg" alt="instagram"></a>
+            <a href=""><img src="./src/assets/image/x.svg" alt="x"></a>
+            <a href=""><img src="./src/assets/image/facebook.svg" alt="facebook"></a>
+        </nav>
+        <div class="support">
+            <h2>Suporte</h2>
+            <a href="perguntas-frequentes">Perguntas frequentes</a>
+            <a href="envio-devoluções">Envio e devoluções</a>
+            <a href="guia-tamanhos">Guia de tamanhos</a>
+            <a href="rastrear-pedido">Rastrear pedido</a>
+        </div>
+        <div class="enterprise">
+            <h2>Empresa</h2>
+            <a href="sobre-nós">Sobre nós</a>
+            <a href="sustentabilidade">Sustentabilidade</a>
+            <a href="carreiras">Carreiras</a>
+            <a href="contato">Contato</a>
+        </div>
+        <div class="coupon">
+            <h3>Use o cupom:</h3>
+            <h2>Newsletter</h2>
+            <h3>Ganhe 10% de desconto <br> na sua primeira compra.</h3>
+        </div>
+        <div class="e-mail">
+            <input type="text" placeholder="Endereço de e-mail">
+        </div> 
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
